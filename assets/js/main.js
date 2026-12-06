@@ -128,18 +128,75 @@
   if (reduceMotion || !("IntersectionObserver" in window)) {
     revealEls.forEach((el) => el.classList.add("is-visible"));
   } else {
+    document
+      .querySelectorAll(".projects-grid, .interests-grid, .contact-grid")
+      .forEach((group) => {
+        Array.from(group.querySelectorAll("[data-reveal]")).forEach((item, i) => {
+          item.style.transitionDelay = Math.min(i * 65, 195) + "ms";
+        });
+      });
+
     const revObs = new IntersectionObserver(
       (entries, obs) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            obs.unobserve(entry.target);
+            const target = entry.target;
+            target.classList.add("is-visible");
+            obs.unobserve(target);
+            if (target.style.transitionDelay) {
+              setTimeout(() => {
+                target.style.transitionDelay = "";
+              }, 820);
+            }
           }
         });
       },
       { rootMargin: "0px 0px -6% 0px", threshold: 0.08 }
     );
-    revealEls.forEach((el) => revObs.observe(el));
+    revealEls.forEach((el) => {
+      if (el.classList.contains("intro-primary") || el.classList.contains("intro-narrative")) {
+        el.classList.add("is-visible");
+      } else {
+        revObs.observe(el);
+      }
+    });
+  }
+
+  /* ── 3B. Liquid Glass Specular Pointer Sheen (Fine Pointer Only) ──────── */
+  if (!reduceMotion && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    let activeSurface = null;
+    let rafId = 0;
+    let lastX = 0;
+    let lastY = 0;
+
+    function applySheenPosition() {
+      rafId = 0;
+      if (!activeSurface) return;
+      const rect = activeSurface.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const px = Math.min(100, Math.max(0, ((lastX - rect.left) / rect.width) * 100));
+      const py = Math.min(100, Math.max(0, ((lastY - rect.top) / rect.height) * 100));
+      activeSurface.style.setProperty("--gx", px.toFixed(1) + "%");
+      activeSurface.style.setProperty("--gy", py.toFixed(1) + "%");
+    }
+
+    document.addEventListener(
+      "pointermove",
+      (e) => {
+        const surface = e.target.closest(".glass-panel, .phones-stage");
+        if (!surface) {
+          activeSurface = null;
+          return;
+        }
+        activeSurface = surface;
+        lastX = e.clientX;
+        lastY = e.clientY;
+        if (!rafId) {
+          rafId = window.requestAnimationFrame(applySheenPosition);
+        }
+      },
+      { passive: true }
+    );
   }
 
   /* ── 4. IST Availability Indicator (Client-Side Schedule) ─────────────── */
@@ -339,12 +396,12 @@
     function goToSlide(nextIdx, manual) {
       idx = (nextIdx + NOVARA_SLIDES.length) % NOVARA_SLIDES.length;
       const slide = NOVARA_SLIDES[idx];
-      mainImg.style.opacity = "0.4";
+      if (!reduceMotion) mainImg.classList.add("is-switching");
       setTimeout(() => {
         mainImg.src = slide.src;
         mainImg.alt = "NOVARA 3D City Simulator — " + slide.title;
-        mainImg.style.opacity = "1";
-      }, 110);
+        mainImg.classList.remove("is-switching");
+      }, reduceMotion ? 0 : 120);
 
       if (captionTitle) captionTitle.textContent = slide.title;
       if (captionSub) captionSub.textContent = slide.caption;
