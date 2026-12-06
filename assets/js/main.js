@@ -266,6 +266,162 @@
     });
   }
 
+  /* ── 5B. Nexus.talks Independent Phone Screen Loader & Recovery ──────── */
+  (function initNexusPhoneScreens() {
+    const screens = Array.from(document.querySelectorAll("[data-phone-screen]"));
+    if (!screens.length) return;
+
+    const DEFAULT_STATUS = {
+      left: "Loading Conversations",
+      center: "Loading Moments UI",
+      right: "Loading Active Chat"
+    };
+
+    screens.forEach((screen) => {
+      const key = screen.getAttribute("data-phone-screen") || "center";
+      const picture = screen.querySelector("picture");
+      const img = screen.querySelector("img[data-phone-img]");
+      const placeholder = screen.querySelector(".phone-placeholder");
+      const statusEl = screen.querySelector(".phone-placeholder-status");
+      const retryBtn = screen.querySelector(".phone-retry-btn");
+      if (!img) return;
+
+      const sourceEls = picture ? Array.from(picture.querySelectorAll("source")) : [];
+      const baseImgSrc = img.getAttribute("src") || "";
+      const baseSrcsets = sourceEls.map((s) => s.getAttribute("srcset") || "");
+      let retryCount = 0;
+      let slowTimer = null;
+
+      function clearSlowTimer() {
+        if (slowTimer) {
+          clearTimeout(slowTimer);
+          slowTimer = null;
+        }
+      }
+
+      function scheduleSlowNotice() {
+        clearSlowTimer();
+        slowTimer = setTimeout(() => {
+          if (
+            !screen.classList.contains("is-loaded") &&
+            !screen.classList.contains("is-failed") &&
+            statusEl
+          ) {
+            statusEl.textContent = navigator.onLine
+              ? "Still loading preview…"
+              : "Offline · Waiting for network";
+          }
+        }, 7000);
+      }
+
+      function setLoadedState() {
+        clearSlowTimer();
+        if (img.naturalWidth <= 0) {
+          setFailedState();
+          return;
+        }
+        screen.classList.remove("is-loading", "is-failed");
+        screen.classList.add("is-loaded");
+        if (placeholder) placeholder.setAttribute("aria-hidden", "true");
+        if (retryBtn) retryBtn.hidden = true;
+        if (statusEl) statusEl.textContent = DEFAULT_STATUS[key] || "Preview ready";
+      }
+
+      function setFailedState() {
+        clearSlowTimer();
+        screen.classList.remove("is-loaded", "is-loading");
+        screen.classList.add("is-failed");
+        if (placeholder) placeholder.setAttribute("aria-hidden", "false");
+        if (statusEl) {
+          statusEl.textContent = navigator.onLine
+            ? "Preview failed to load"
+            : "Offline · Preview unavailable";
+        }
+        if (retryBtn) retryBtn.hidden = false;
+      }
+
+      function handleSuccess() {
+        if (typeof img.decode === "function") {
+          img.decode().catch(() => {}).then(() => {
+            if (img.naturalWidth > 0) setLoadedState();
+            else setFailedState();
+          });
+        } else {
+          setLoadedState();
+        }
+      }
+
+      function appendRetryToken(urlList, token) {
+        return urlList.replace(/(assets\/[^\s,]+)/g, (match) => {
+          const clean = match.split("?")[0];
+          return clean + "?retry=" + token;
+        });
+      }
+
+      function retryLoad() {
+        retryCount += 1;
+        screen.classList.remove("is-failed", "is-loaded");
+        screen.classList.add("is-loading");
+        if (retryBtn) retryBtn.hidden = true;
+        if (statusEl) statusEl.textContent = "Retrying preview…";
+        scheduleSlowNotice();
+
+        sourceEls.forEach((s, i) => {
+          if (baseSrcsets[i]) {
+            s.setAttribute("srcset", appendRetryToken(baseSrcsets[i], retryCount));
+          }
+        });
+        if (baseImgSrc) {
+          img.loading = "eager";
+          img.src = appendRetryToken(baseImgSrc, retryCount);
+        }
+      }
+
+      img.addEventListener("load", handleSuccess);
+      img.addEventListener("error", setFailedState);
+
+      if (retryBtn) {
+        retryBtn.addEventListener("click", retryLoad);
+      }
+
+      window.addEventListener("online", () => {
+        if (screen.classList.contains("is-failed")) {
+          retryLoad();
+        }
+      });
+
+      if (img.complete) {
+        if (img.naturalWidth > 0) {
+          handleSuccess();
+          return;
+        }
+        if (img.currentSrc) {
+          setFailedState();
+          return;
+        }
+      }
+
+      if ("IntersectionObserver" in window) {
+        const visObs = new IntersectionObserver(
+          (entries) => {
+            if (entries[0].isIntersecting) {
+              visObs.disconnect();
+              if (!screen.classList.contains("is-loaded") && !screen.classList.contains("is-failed")) {
+                scheduleSlowNotice();
+              }
+            }
+          },
+          { rootMargin: "120px 0px" }
+        );
+        visObs.observe(screen);
+      } else {
+        scheduleSlowNotice();
+      }
+
+      screen.classList.add("is-loading");
+    });
+  })();
+
   /* ── 6. NOVARA 10-Slide Interactive Gallery & Modal ───────────────────── */
   const NOVARA_SLIDES = [
     {
