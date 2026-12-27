@@ -121,6 +121,18 @@
       "description": "An experimental 100% procedural 3D city and aviation simulator built with Three.js and TypeScript featuring Valemont Metropolis, multi-modal transit, and a Cinematic Director suite.",
       "image": "https://theaasiff.github.io/assets/novara/hero-novara-skyline.webp",
       "author": { "@id": "https://theaasiff.github.io/#person" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://theaasiff.github.io/#hoppods-care",
+      "name": "HopPods Care",
+      "url": "https://github.com/theaasiff/hoppods-care",
+      "mainEntityOfPage": "https://theaasiff.github.io/#hoppods-care",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Windows 10/11",
+      "description": "An open-source, zero-dependency Windows Bluetooth earbud battery monitor, discharge-based health estimator, 8-test Web Audio acoustic suite, and system tray notifier.",
+      "image": "https://theaasiff.github.io/assets/hoppods/01-overview-light.png",
+      "author": { "@id": "https://theaasiff.github.io/#person" }
     }
   ]
 }
@@ -259,7 +271,7 @@
           <h2 class="section-title" id="projectsHeading">Works &amp; Experiments</h2>
         </div>
         <p class="section-lead">
-          Six projects across real-time messaging, procedural 3D simulation, interactive utilities, and atmospheric web experiments.
+          Seven projects across real-time messaging, desktop audio utilities, procedural 3D simulation, and atmospheric web experiments.
         </p>
       </div>
 
@@ -607,6 +619,80 @@
           </article>
 
         </div>
+
+        <!-- 7. HOPPODS CARE (OPEN SOURCE WINDOWS UTILITY) -->
+        <article class="hoppods-card glass-panel" id="hoppods-care" data-reveal>
+          <div class="nexus-top">
+            <div>
+              <div class="project-meta-row">
+                <span class="meta-pill">07 · OPEN SOURCE</span>
+                <span class="meta-pill is-live"><span class="live-dot" aria-hidden="true"></span> MIT License</span>
+                <span class="meta-pill">Windows Utility</span>
+              </div>
+              <h3 class="nexus-title">HopPods Care</h3>
+              <p class="nexus-subtitle">
+                A zero-dependency Windows Bluetooth earbud battery monitor, discharge-based health estimator, 8-test Web Audio studio, and taskbar tray notifier — auto-detecting connected earbuds via Windows PnP.
+              </p>
+            </div>
+
+            <div class="nexus-actions">
+              <a href="https://github.com/theaasiff/hoppods-care/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-solid">
+                Download for Windows &darr;
+              </a>
+              <a href="https://github.com/theaasiff/hoppods-care" target="_blank" rel="noopener noreferrer" class="btn-glass">
+                GitHub Repository &nearr;
+              </a>
+            </div>
+          </div>
+
+          <div class="hoppods-trio" role="region" aria-label="HopPods Care screenshots">
+            <figure class="hoppods-shot">
+              <img src="assets/hoppods/01-overview-light.png" alt="HopPods Care overview dashboard in light mode showing live 90% battery gauge and quick checks" width="1440" height="900" loading="lazy" decoding="async" />
+              <figcaption>01 · Overview (Light)</figcaption>
+            </figure>
+            <figure class="hoppods-shot">
+              <img src="assets/hoppods/02-earbud-tests-dark.png" alt="HopPods Care acoustic test studio in dark mode with frequency sweep oscilloscope and EQ presets" width="1440" height="900" loading="lazy" decoding="async" />
+              <figcaption>02 · Earbud Tests (Dark)</figcaption>
+            </figure>
+            <figure class="hoppods-shot">
+              <img src="assets/hoppods/03-battery-health-light.png" alt="HopPods Care battery health analytics with discharge history chart and charge time planner" width="1440" height="900" loading="lazy" decoding="async" />
+              <figcaption>03 · Battery Health</figcaption>
+            </figure>
+          </div>
+
+          <div class="hoppods-meta-grid">
+            <div>
+              <p class="nexus-desc">
+                Built with Node.js (zero npm packages), native Windows PnP PowerShell telemetry, Server-Sent Events, and the Web Audio API. Includes L/R stereo isolation, 20 Hz–18 kHz sweep with Wave/FFT oscilloscope, pink noise channel matching, Bluetooth latency tap test, bass rattle pulses, phase alignment, volume balance, and 5-second mic playback.
+              </p>
+              <div class="nexus-stack">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Windows PnP</span>
+                <span class="tech-tag">PowerShell Tray</span>
+                <span class="tech-tag">Web Audio API</span>
+                <span class="tech-tag">Zero Dependencies</span>
+              </div>
+            </div>
+            <div class="nexus-facts">
+              <div class="fact-cell">
+                <span class="fact-k">PLATFORM</span>
+                <span class="fact-v">Windows 10 / 11 (Local)</span>
+              </div>
+              <div class="fact-cell">
+                <span class="fact-k">PRIVACY</span>
+                <span class="fact-v">100% Local · No Cloud</span>
+              </div>
+              <div class="fact-cell">
+                <span class="fact-k">TESTED HARDWARE</span>
+                <span class="fact-v">KDM-A1 HopPods (Auto-Detect)</span>
+              </div>
+              <div class="fact-cell">
+                <span class="fact-k">LICENSE</span>
+                <span class="fact-v">MIT · Open Source</span>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
