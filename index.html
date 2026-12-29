@@ -3,39 +3,45 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Aasif (TheAasiff) — Web, Desktop &amp; 3D Projects</title>
-<meta name="description" content="Personal portfolio of Aasif (TheAasiff) — student developer building Nexus.talks, NOVARA 3D city simulator, AudioCare, and small web tools." />
+<title>Aasif (TheAasiff) — Systems, Graphics &amp; Interfaces · Portfolio</title>
+<meta name="description" content="Personal portfolio of Aasif (TheAasiff) — Class 12 student, creator, and experimental web developer building Nexus.talks, NOVARA 3D city simulator, and interactive web systems." />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#FFFFFF" />
+<meta name="theme-color" content="#F5F0EA" />
 
+<!-- Favicon & App Icons -->
 <link rel="icon" href="favicon.ico" sizes="any" />
 <link rel="icon" href="assets/nexus/icon.svg" type="image/svg+xml" />
 <link rel="icon" href="assets/nexus/icon-192.png" sizes="192x192" type="image/png" />
 <link rel="icon" href="assets/nexus/icon-512.png" sizes="512x512" type="image/png" />
 <link rel="apple-touch-icon" href="assets/nexus/icon-192.png" />
 
+<!-- Canonical & Portfolio Identity -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
 <link rel="canonical" href="https://theaasiff.github.io/" />
 <link rel="me" href="https://github.com/theaasiff" />
 <link rel="me" href="https://www.instagram.com/aasiff.in/" />
 
+<!-- Open Graph / Facebook -->
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://theaasiff.github.io/" />
-<meta property="og:title" content="Aasif (TheAasiff) — Web, Desktop &amp; 3D Projects" />
-<meta property="og:description" content="Personal portfolio of Aasif (TheAasiff) featuring Nexus.talks, NOVARA 3D city simulator, AudioCare, and small web tools." />
-<meta property="og:site_name" content="Aasif · TheAasiff" />
+<meta property="og:title" content="Aasif (TheAasiff) — Personal Portfolio · Nexus.talks &amp; NOVARA" />
+<meta property="og:description" content="Personal portfolio of Aasif (TheAasiff), student and experimental web developer building Nexus.talks, NOVARA 3D city simulator, and creative web systems." />
+<meta property="og:site_name" content="Aasif Portfolio · TheAasiff" />
 <meta property="og:image" content="https://theaasiff.github.io/assets/nexus/demo-desktop-active-chat.png" />
 <meta property="og:image:width" content="1414" />
 <meta property="og:image:height" content="807" />
-<meta property="og:image:alt" content="Nexus.talks desktop chat workspace built by Aasif" />
+<meta property="og:image:alt" content="Nexus.talks desktop conversation workspace built by Aasif (TheAasiff)" />
 
+<!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:url" content="https://theaasiff.github.io/" />
-<meta name="twitter:title" content="Aasif (TheAasiff) — Web, Desktop &amp; 3D Projects" />
-<meta name="twitter:description" content="Student developer building Nexus.talks, NOVARA 3D city simulator, AudioCare, and small web tools." />
+<meta name="twitter:title" content="Aasif (TheAasiff) — Personal Portfolio · Nexus.talks &amp; NOVARA" />
+<meta name="twitter:description" content="Personal portfolio of Aasif (TheAasiff), student and experimental web developer building Nexus.talks, NOVARA 3D city simulator, and creative web systems." />
 <meta name="twitter:image" content="https://theaasiff.github.io/assets/nexus/demo-desktop-active-chat.png" />
+<meta name="twitter:image:alt" content="Nexus.talks desktop conversation workspace built by Aasif (TheAasiff)" />
 
+<!-- Structured Data (JSON-LD) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,7 +52,17 @@
       "url": "https://theaasiff.github.io/",
       "name": "Aasif Portfolio",
       "alternateName": ["TheAasiff", "theaasiff.github.io"],
+      "description": "Personal portfolio of Aasif (TheAasiff) featuring Nexus.talks, NOVARA 3D city simulator, and experimental web systems.",
       "publisher": { "@id": "https://theaasiff.github.io/#person" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://theaasiff.github.io/#profilepage",
+      "url": "https://theaasiff.github.io/",
+      "name": "Aasif (TheAasiff) — Personal Portfolio",
+      "isPartOf": { "@id": "https://theaasiff.github.io/#website" },
+      "mainEntity": { "@id": "https://theaasiff.github.io/#person" },
       "inLanguage": "en"
     },
     {
@@ -55,11 +71,27 @@
       "name": "Aasif",
       "alternateName": ["TheAasiff", "the.aasif9"],
       "url": "https://theaasiff.github.io/",
-      "jobTitle": "Student & Web Developer",
+      "mainEntityOfPage": { "@id": "https://theaasiff.github.io/#profilepage" },
+      "jobTitle": "Student & Experimental Web Developer",
+      "description": "Student, creator, and independent web developer behind Nexus.talks, NOVARA, NEXUS Calculator, NEXUS Speed, The Dark File, and DEADCORE.",
       "sameAs": [
         "https://github.com/theaasiff",
         "https://www.instagram.com/aasiff.in/",
         "https://discord.com/users/1522979423329190110"
+      ],
+      "knowsAbout": [
+        "Web Development",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "Next.js",
+        "React",
+        "Cloudflare Workers",
+        "PostgreSQL",
+        "Three.js",
+        "WebGL2",
+        "Procedural Generation"
       ]
     },
     {
@@ -67,18 +99,27 @@
       "@id": "https://theaasiff.github.io/#nexus-talks",
       "name": "Nexus.talks",
       "url": "https://nexus-talks-staging.nexustalks.workers.dev/",
-      "sameAs": ["https://github.com/nexustalks-app/nexus.talks"],
+      "mainEntityOfPage": "https://theaasiff.github.io/#nexus-talks",
+      "sameAs": [
+        "https://github.com/nexustalks-app/nexus.talks"
+      ],
       "applicationCategory": "CommunicationApplication",
       "operatingSystem": "Web",
+      "description": "A calm, privacy-first real-time messaging platform built with Next.js 15, React 19, Supabase PostgreSQL Row Level Security, and Cloudflare Workers.",
+      "image": "https://theaasiff.github.io/assets/nexus/demo-desktop-active-chat.png",
       "author": { "@id": "https://theaasiff.github.io/#person" }
     },
     {
       "@type": "SoftwareApplication",
       "@id": "https://theaasiff.github.io/#novara-app",
       "name": "NOVARA",
+      "alternateName": "NOVARA 3D City Simulator",
       "url": "https://theaasiff.github.io/#novara",
+      "mainEntityOfPage": "https://theaasiff.github.io/#novara",
       "applicationCategory": "Simulation",
-      "operatingSystem": "WebGL2",
+      "operatingSystem": "WebGL2 (Desktop Local Build)",
+      "description": "An experimental 100% procedural 3D city and aviation simulator built with Three.js and TypeScript featuring Valemont Metropolis, multi-modal transit, and a Cinematic Director suite.",
+      "image": "https://theaasiff.github.io/assets/novara/hero-novara-skyline.webp",
       "author": { "@id": "https://theaasiff.github.io/#person" }
     },
     {
@@ -86,454 +127,760 @@
       "@id": "https://theaasiff.github.io/#audiocare",
       "name": "AudioCare",
       "url": "https://github.com/theaasiff/audiocare",
+      "mainEntityOfPage": "https://theaasiff.github.io/#audiocare",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Windows 10/11",
+      "description": "An open-source, zero-dependency Windows Bluetooth battery monitor, discharge-based health estimator, 8-test Web Audio studio, and system tray notifier for all earbuds, AirPods, headphones, and headsets.",
+      "image": "https://theaasiff.github.io/assets/audiocare/01-overview-light.png",
       "author": { "@id": "https://theaasiff.github.io/#person" }
     }
   ]
 }
 </script>
 
+<!-- Typography & Styles -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
 
 <a class="skip-link" href="#main">Skip to content</a>
 
-<!-- HEADER -->
+<!-- ======================== NAVIGATION ======================== -->
 <header class="site-nav" id="siteNav">
-  <div class="container nav-inner">
-    <a class="nav-brand" href="#top">Aasif</a>
+  <div class="container">
+    <div class="nav-shell">
+      <a class="nav-brand" href="#about">
+        <span>AASIF</span>
+        <span class="nav-brand-sub">SYSTEMS, GRAPHICS &amp; INTERFACES</span>
+      </a>
 
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#projects">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#interests">Interests</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-    <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
-      <span></span><span></span>
-    </button>
+      <div class="nav-right">
+        <div class="admin-availability" id="adminAvailability">
+          <button type="button" class="availability-btn" id="availabilityBtn" aria-expanded="false" aria-describedby="availabilityTooltip">
+            <span class="availability-dot" aria-hidden="true"></span>
+            <span id="availabilityStatus">ONLINE</span>
+          </button>
+          <div class="availability-tooltip" id="availabilityTooltip" role="tooltip">
+            <p class="tooltip-title">IST AVAILABILITY</p>
+            <div class="tooltip-times">
+              <span>10:00 — 17:00</span>
+              <span>19:30 — 03:00</span>
+            </div>
+            <p class="tooltip-tz">Asia/Kolkata · UTC+5:30</p>
+          </div>
+        </div>
+
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
   </div>
 </header>
 
-<!-- MOBILE DRAWER -->
+<!-- Mobile Navigation Drawer -->
 <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
   <nav class="mobile-drawer-links" aria-label="Mobile">
-    <a href="#projects"><span>01</span> Work</a>
-    <a href="#about"><span>02</span> About</a>
-    <a href="#contact"><span>03</span> Contact</a>
+    <a href="#about"><span>01</span> About</a>
+    <a href="#projects"><span>02</span> Selected Projects</a>
+    <a href="#interests"><span>03</span> Creative Interests</a>
+    <a href="#journey"><span>04</span> Personal Journey</a>
+    <a href="#contact"><span>05</span> Contact</a>
   </nav>
   <div class="mobile-drawer-meta">
-    <span>@theaasiff</span>
+    <span>CLASS 12 · THEAASIFF</span>
     <span>2026</span>
   </div>
 </div>
 
+<!-- ======================== MAIN PORTFOLIO ======================== -->
 <main id="main">
 
-  <!-- HERO — REAL WORK IMMEDIATELY VISIBLE -->
-  <section class="hero" id="top" aria-labelledby="introHeading">
+  <!-- 1. INTRODUCTION / ABOUT AASIF -->
+  <section class="intro-section" id="about" aria-labelledby="introHeading">
     <div class="container">
-      <div class="hero-top" data-reveal>
-        <h1 class="hero-title" id="introHeading">Aasif</h1>
-        <p class="hero-sub">
-          Class 12 student in India building real-time web apps, small Windows utilities, and procedural 3D experiments.
-        </p>
-        <div class="hero-links">
-          <a href="#projects" class="link-primary">See projects &darr;</a>
-          <a href="https://github.com/theaasiff" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
-          <a href="https://www.instagram.com/aasiff.in/" target="_blank" rel="noopener noreferrer">Instagram &nearr;</a>
-          <a href="#contact">Email</a>
-        </div>
-      </div>
+      <div class="intro-grid">
+        <div class="intro-primary" data-reveal>
+          <div class="intro-signature glass-panel">
+            <span class="intro-signature-dot" aria-hidden="true"></span>
+            <span>AASIF — SYSTEMS, GRAPHICS &amp; INTERFACES</span>
+          </div>
 
-      <!-- 3-Column Visual Work Strip Above the Fold -->
-      <div class="hero-strip" aria-label="Featured projects preview">
-        <a class="strip-card" href="#nexus-talks">
-          <div class="strip-media">
-            <img src="assets/nexus/demo-desktop-active-chat.webp" alt="Nexus.talks desktop messaging workspace" width="1414" height="807" loading="eager" decoding="async" />
-          </div>
-          <div class="strip-meta">
-            <span class="strip-name">Nexus.talks</span>
-            <span class="strip-kind">Chat App</span>
-          </div>
-        </a>
+          <h1 class="intro-title" id="introHeading">I'm Aasif (TheAasiff)</h1>
+          <p class="intro-role">A student, creator, and experimental web developer.</p>
 
-        <a class="strip-card" href="#novara">
-          <div class="strip-media">
-            <img src="assets/novara/hero-novara-skyline.webp" alt="NOVARA procedural 3D city skyline" width="1920" height="1080" loading="eager" decoding="async" />
-          </div>
-          <div class="strip-meta">
-            <span class="strip-name">NOVARA</span>
-            <span class="strip-kind">3D City Sim</span>
-          </div>
-        </a>
+          <blockquote class="intro-quote glass-panel">
+            <p>“I don't just write code to ship features. I build digital spaces to understand how complex systems breathe.”</p>
+            <footer>— AASIF. SYSTEMS, GRAPHICS &amp; INTERFACES</footer>
+          </blockquote>
 
-        <a class="strip-card" href="#audiocare">
-          <div class="strip-media">
-            <img src="assets/audiocare/01-overview-light.png" alt="AudioCare Windows Bluetooth earbud battery monitor" width="1440" height="900" loading="eager" decoding="async" />
-          </div>
-          <div class="strip-meta">
-            <span class="strip-name">AudioCare</span>
-            <span class="strip-kind">Windows Tool</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="section" id="projects" aria-labelledby="projectsHeading">
-    <div class="container">
-      <div class="section-head">
-        <h2 class="section-title" id="projectsHeading">Selected Work</h2>
-        <span class="section-count">01 &mdash; 07</span>
-      </div>
-
-      <!-- 01. NEXUS.TALKS -->
-      <article class="case" id="nexus-talks" data-reveal>
-        <div class="case-head">
-          <div>
-            <p class="case-meta">01 &middot; Messaging App &middot; Staging Live</p>
-            <h3 class="case-title">Nexus.talks</h3>
-            <p class="case-lead">
-              A real-time chat app built with Next.js 15, React 19, Supabase (Postgres RLS + Realtime), and Cloudflare Workers. Includes an isolated local demo mode so you can click around without signing up.
-            </p>
-          </div>
-          <div class="case-actions">
-            <a href="https://nexus-talks-staging.nexustalks.workers.dev/" target="_blank" rel="noopener noreferrer" class="btn-solid">Open demo &nearr;</a>
-            <a href="https://github.com/nexustalks-app/nexus.talks" target="_blank" rel="noopener noreferrer" class="btn-outline">Source &nearr;</a>
+          <div class="intro-actions">
+            <a href="#projects" class="btn-solid">Explore Selected Projects &rarr;</a>
+            <a href="#contact" class="btn-glass">Get in Touch</a>
           </div>
         </div>
 
-        <div class="phones-stage" role="region" aria-label="Nexus.talks mobile interface screenshots">
-          <div class="phones-trio">
-            <div class="phone-unit phone-unit--left">
-              <div class="phone-device">
-                <div class="phone-screen" data-phone-screen="left">
-                  <div class="phone-placeholder" aria-hidden="true">
-                    <span class="phone-placeholder-status">Loading…</span>
-                    <button type="button" class="phone-retry-btn" hidden>Retry</button>
-                  </div>
-                  <picture>
-                    <source type="image/webp" srcset="assets/nexus/demo-refinement-mobile-480w.webp 480w, assets/nexus/demo-refinement-mobile.webp 780w" sizes="(max-width: 768px) 30vw, 220px" />
-                    <img src="assets/nexus/demo-refinement-mobile.png" alt="Nexus.talks mobile dark conversations list" width="780" height="1688" loading="lazy" decoding="async" data-phone-img />
-                  </picture>
-                </div>
-              </div>
-            </div>
+        <div class="intro-narrative glass-panel" data-reveal>
+          <p>
+            I'm currently studying <strong>Class 12</strong>, while exploring different creative and technical worlds. I build websites, experiment with interfaces, edit gaming videos and photos, photograph the sky, explore AI, and write stories that often lean toward the darker side.
+          </p>
 
-            <div class="phone-unit phone-unit--center">
-              <div class="phone-device">
-                <div class="phone-screen" data-phone-screen="center">
-                  <div class="phone-placeholder" aria-hidden="true">
-                    <span class="phone-placeholder-status">Loading…</span>
-                    <button type="button" class="phone-retry-btn" hidden>Retry</button>
-                  </div>
-                  <picture>
-                    <source type="image/webp" srcset="assets/nexus/screenshot-mobile-nexustalks-480w.webp 480w, assets/nexus/screenshot-mobile-nexustalks.webp 720w" sizes="(max-width: 768px) 36vw, 260px" />
-                    <img src="assets/nexus/screenshot-mobile-nexustalks.jpg" alt="Nexus.talks mobile light conversations list and Moments" width="720" height="1640" loading="lazy" decoding="async" data-phone-img />
-                  </picture>
-                </div>
-              </div>
-            </div>
+          <p class="intro-thesis">I'm still learning — and that's intentional.</p>
 
-            <div class="phone-unit phone-unit--right">
-              <div class="phone-device">
-                <div class="phone-screen" data-phone-screen="right">
-                  <div class="phone-placeholder" aria-hidden="true">
-                    <span class="phone-placeholder-status">Loading…</span>
-                    <button type="button" class="phone-retry-btn" hidden>Retry</button>
-                  </div>
-                  <picture>
-                    <source type="image/webp" srcset="assets/nexus/demo-mobile-chat-480w.webp 480w, assets/nexus/demo-mobile-chat.webp 780w" sizes="(max-width: 768px) 30vw, 220px" />
-                    <img src="assets/nexus/demo-mobile-chat.png" alt="Nexus.talks mobile active chat view" width="780" height="1688" loading="lazy" decoding="async" data-phone-img />
-                  </picture>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+          <p>
+            I work with <strong>CapCut</strong> regularly while learning tools like <strong>After Effects, Photoshop, and DaVinci Resolve</strong>. On the web, I'm interested not only in making things work, but in how they look, feel, and make people experience something.
+          </p>
 
-        <div class="case-details">
-          <div class="tag-row">
-            <span>Next.js 15</span>
-            <span>React 19</span>
-            <span>TypeScript</span>
-            <span>Supabase RLS</span>
-            <span>Cloudflare Workers</span>
-          </div>
-          <button type="button" class="text-toggle" id="nexusViewsToggle" aria-expanded="false" aria-controls="nexusViewsGrid">
-            VIEW DESKTOP &amp; ADDITIONAL SCREENS ↓
-          </button>
-        </div>
-
-        <div class="extra-views-grid" id="nexusViewsGrid">
-          <figure class="shot-card">
-            <picture>
-              <source type="image/webp" srcset="assets/nexus/demo-desktop-active-chat.webp" />
-              <img src="assets/nexus/demo-desktop-active-chat.png" alt="Nexus.talks desktop chat workspace" width="1414" height="807" loading="lazy" decoding="async" />
-            </picture>
-            <figcaption>Desktop chat</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <picture>
-              <source type="image/webp" srcset="assets/nexus/demo-avatar-showcase.webp" />
-              <img src="assets/nexus/demo-avatar-showcase.png" alt="Nexus.talks avatar view" width="1414" height="807" loading="lazy" decoding="async" />
-            </picture>
-            <figcaption>Avatars &amp; empty state</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <picture>
-              <source type="image/webp" srcset="assets/nexus/demo-refinement-dark-profile.webp" />
-              <img src="assets/nexus/demo-refinement-dark-profile.png" alt="Nexus.talks dark profile screen" width="1414" height="807" loading="lazy" decoding="async" />
-            </picture>
-            <figcaption>Profile &amp; privacy</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <picture>
-              <source type="image/webp" srcset="assets/nexus/demo-refinement-dark-discovery.webp" />
-              <img src="assets/nexus/demo-refinement-dark-discovery.png" alt="Nexus.talks discovery screen" width="1414" height="807" loading="lazy" decoding="async" />
-            </picture>
-            <figcaption>Discovery</figcaption>
-          </figure>
-        </div>
-      </article>
-
-      <!-- 02. NOVARA -->
-      <article class="case" id="novara" data-reveal>
-        <div class="case-head">
-          <div>
-            <p class="case-meta">02 &middot; 3D Simulation &middot; Local WebGL2 Build</p>
-            <h3 class="case-title">NOVARA</h3>
-            <p class="case-lead">
-              A 100% procedural 3D city and airport simulator in Three.js (r186), TypeScript, and WebGL2. No downloaded 3D models &mdash; builds a full skyline, elevated metro line, rail corridor, road traffic, and a 21-route camera director in code.
-            </p>
-          </div>
-          <div class="case-actions">
-            <button type="button" class="btn-outline" id="btnNovaraGameplay" aria-haspopup="dialog" aria-controls="novaraVideoModal">
-              Preview info
-            </button>
-          </div>
-        </div>
-
-        <div class="novara-frame">
-          <div class="novara-viewport" id="novaraViewport" role="region" aria-label="NOVARA 3D Screenshot Gallery">
-            <div class="novara-overlay-bar">
-              <button type="button" class="novara-pill" id="novaraPlayPauseBtn">PAUSE AUTOPLAY</button>
-              <div class="novara-pill" aria-live="polite">
-                <span id="novaraSlideCurr">01</span> / 10
-              </div>
-            </div>
-
-            <button type="button" class="novara-arrow prev" id="novaraPrevBtn" aria-label="Previous NOVARA screenshot">&lsaquo;</button>
-            <button type="button" class="novara-arrow next" id="novaraNextBtn" aria-label="Next NOVARA screenshot">&rsaquo;</button>
-
-            <img id="novaraMainImg" src="assets/novara/hero-novara-skyline.webp" alt="NOVARA procedural 3D metropolis skyline" width="1920" height="1080" loading="lazy" decoding="async" />
-
-            <div class="novara-progress-track">
-              <div class="novara-progress-bar" id="novaraProgressBar"></div>
-            </div>
+          <div class="intro-stanza">
+            <p>Sometimes I build something useful.</p>
+            <p>Sometimes I build something strange.</p>
+            <p>Sometimes I build something just to see what happens.</p>
           </div>
 
-          <div class="novara-thumbs" id="novaraThumbTrack" role="group" aria-label="NOVARA Views">
-            <button type="button" class="novara-thumb-item is-active" aria-pressed="true">01 Skyline</button>
-            <button type="button" class="novara-thumb-item" aria-pressed="false">02 Airport</button>
-            <button type="button" class="novara-thumb-item" aria-pressed="false">03 Metro</button>
-            <button type="button" class="novara-thumb-item" aria-pressed="false">04 Rail</button>
-            <button type="button" class="novara-thumb-item" aria-pressed="false">05 Streets</button>
-            <button type="button" class="novara-thumb-item" aria-pressed="false">06 Canyon</button>
-            <button type="button" class="novara-thumb-item" aria-pressed="false">07 Aerial</button>
-            <button type="button" class="novara-thumb-item" aria-pressed="false">08 Lake</button>
-            <button type="button" class="novara-thumb-item" aria-pressed="false">09 Night</button>
-            <button type="button" class="novara-thumb-item" aria-pressed="false">10 Director</button>
+          <p class="intro-coda">
+            I don't have everything figured out yet.<br />
+            <strong>Maybe that's the interesting part.</strong>
+          </p>
+
+          <div class="intro-mantra-box">
+            <p class="intro-mantra">I BUILD. I CREATE. I EXPLORE.</p>
+            <p class="intro-closing">And this portfolio is where I keep the things I discover along the way.</p>
           </div>
-
-          <div class="novara-caption-bar">
-            <span class="novara-caption-title" id="novaraCaptionLabel">01 · DOWNTOWN SKYLINE</span>
-            <span class="novara-caption-sub" id="novaraCaptionSub">Crown Plaza Skyscraper Core · Golden Hour Sunlight (17:21) · ACES Tone Mapping</span>
-          </div>
-        </div>
-
-        <div class="case-details">
-          <div class="tag-row">
-            <span>Three.js r186</span>
-            <span>TypeScript</span>
-            <span>WebGL2</span>
-            <span>Procedural Geometry</span>
-          </div>
-          <span class="case-note">Runs locally on desktop WebGL hardware (localhost:5173).</span>
-        </div>
-      </article>
-
-      <!-- 03. AUDIOCARE (RIGHT BELOW NOVARA) -->
-      <article class="case" id="audiocare" data-reveal>
-        <div class="case-head">
-          <div>
-            <p class="case-meta">03 &middot; Windows Utility &middot; Open Source (MIT)</p>
-            <h3 class="case-title">AudioCare</h3>
-            <p class="case-lead">
-              A zero-dependency Windows app for checking Bluetooth earbud, AirPods, and headphone battery %, discharge-based battery health estimates, 7-day drain history, and 8 Web Audio tests (L/R balance, sweep, bass rattle, pink noise, latency tap, oscilloscope, EQ, and mic check).
-            </p>
-          </div>
-          <div class="case-actions">
-            <a href="https://github.com/theaasiff/audiocare/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-solid">Download ZIP &darr;</a>
-            <a href="https://github.com/theaasiff/audiocare" target="_blank" rel="noopener noreferrer" class="btn-outline">GitHub &nearr;</a>
-          </div>
-        </div>
-
-        <div class="shot-grid-3" role="region" aria-label="AudioCare screenshots">
-          <figure class="shot-card">
-            <img src="assets/audiocare/01-overview-light.png" alt="AudioCare overview dashboard in light mode" width="1440" height="900" loading="lazy" decoding="async" />
-            <figcaption>Overview (light)</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="assets/audiocare/02-earbud-tests-dark.png" alt="AudioCare 8-test audio studio in dark mode" width="1440" height="900" loading="lazy" decoding="async" />
-            <figcaption>Audio test studio (dark)</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="assets/audiocare/03-battery-health-light.png" alt="AudioCare battery health and 7-day drain analytics" width="1440" height="900" loading="lazy" decoding="async" />
-            <figcaption>Battery health &amp; drain</figcaption>
-          </figure>
-        </div>
-
-        <div class="case-details">
-          <div class="tag-row">
-            <span>Node.js</span>
-            <span>PowerShell</span>
-            <span>Windows PnP</span>
-            <span>Web Audio API</span>
-            <span>MIT</span>
-          </div>
-          <span class="case-note">100% local. Zero npm packages.</span>
-        </div>
-      </article>
-
-      <!-- 04–07. MORE PROJECTS (CLEAN EDITORIAL INDEX TABLE) -->
-      <div class="more-projects" data-reveal>
-        <div class="section-head section-head--compact">
-          <h3 class="subsection-title">Smaller Web Projects</h3>
-          <span class="section-count">04 &mdash; 07</span>
-        </div>
-
-        <div class="index-list">
-          <a class="index-row" id="calculator" href="https://nexuscalculater.netlify.app/" target="_blank" rel="noopener noreferrer">
-            <span class="index-num">04</span>
-            <span class="index-name">Calculator</span>
-            <span class="index-desc">Dark-mode web calculator with keyboard support and calculation history.</span>
-            <span class="index-kind">Web Tool</span>
-            <span class="index-arrow" aria-hidden="true">&nearr;</span>
-          </a>
-
-          <a class="index-row" id="deadcore" href="https://deadcore.netlify.app/" target="_blank" rel="noopener noreferrer">
-            <span class="index-num">05</span>
-            <span class="index-name">Deadcore</span>
-            <span class="index-desc">An experimental ARG-style scroll page built around static, fragments, and mood.</span>
-            <span class="index-kind">Experiment</span>
-            <span class="index-arrow" aria-hidden="true">&nearr;</span>
-          </a>
-
-          <a class="index-row" id="nexus-speed" href="https://nexusspeedbyaasif.netlify.app" target="_blank" rel="noopener noreferrer">
-            <span class="index-num">06</span>
-            <span class="index-name">Nexus Speed</span>
-            <span class="index-desc">Browser internet speed test checking ping, download, and upload.</span>
-            <span class="index-kind">Web Tool</span>
-            <span class="index-arrow" aria-hidden="true">&nearr;</span>
-          </a>
-
-          <a class="index-row" id="dark-file" href="https://thedarkfile.netlify.app/" target="_blank" rel="noopener noreferrer">
-            <span class="index-num">07</span>
-            <span class="index-name">Dark File</span>
-            <span class="index-desc">Scroll-driven true-crime case archive in chapters. Mature subject matter.</span>
-            <span class="index-kind">Story</span>
-            <span class="index-arrow" aria-hidden="true">&nearr;</span>
-          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="section" id="about" aria-labelledby="aboutHeading">
+  <!-- 2. SELECTED PROJECTS -->
+  <section class="section-block" id="projects" aria-labelledby="projectsHeading">
     <div class="container">
-      <div class="about-grid" data-reveal>
+      <div class="section-header" data-reveal>
         <div>
-          <h2 class="section-title" id="aboutHeading">About</h2>
-          <p class="about-copy">
-            I'm Aasif, a Class 12 student in India who likes building web apps, desktop utilities, and weird side experiments. Outside code, I edit gaming videos in CapCut, learn After Effects, Photoshop, and DaVinci Resolve, photograph the sky, and write short darker fiction.
-          </p>
-          <p class="about-copy">
-            Still learning a lot as I go &mdash; most projects start because I got annoyed by a bloated app or wanted to see if I could build it from scratch.
-          </p>
+          <p class="eyebrow">02 / SELECTED PROJECTS</p>
+          <h2 class="section-title" id="projectsHeading">Works &amp; Experiments</h2>
         </div>
+        <p class="section-lead">
+          Seven projects across real-time messaging, desktop audio utilities, procedural 3D simulation, and atmospheric web experiments.
+        </p>
+      </div>
 
-        <dl class="about-list">
-          <div>
-            <dt>Currently</dt>
-            <dd>Class 12 · building small tools &amp; web apps</dd>
+      <div class="projects-stack">
+
+        <!-- 1. NEXUS.TALKS (SIGNATURE 3-PHONE SHOWCASE) -->
+        <article class="nexus-flagship glass-panel" id="nexus-talks" data-reveal>
+          <div class="nexus-top">
+            <div>
+              <div class="project-meta-row">
+                <span class="meta-pill is-wine">01 · FLAGSHIP</span>
+                <span class="meta-pill is-live"><span class="live-dot" aria-hidden="true"></span> Staging Live</span>
+                <span class="meta-pill">Real-Time Messaging</span>
+              </div>
+              <h3 class="nexus-title">Nexus.talks</h3>
+              <p class="nexus-subtitle">
+                A calm, privacy-first real-time messaging platform built around deliberate dialogue, typographic restraint, and the Wine &amp; Porcelain design system.
+              </p>
+            </div>
+
+            <div class="nexus-actions">
+              <a href="https://nexus-talks-staging.nexustalks.workers.dev/" target="_blank" rel="noopener noreferrer" class="btn-solid">
+                Open Staging Preview &rarr;
+              </a>
+              <a href="https://github.com/nexustalks-app/nexus.talks" target="_blank" rel="noopener noreferrer" class="btn-glass">
+                GitHub Repository &nearr;
+              </a>
+            </div>
           </div>
-          <div>
-            <dt>Code</dt>
-            <dd>HTML, CSS, JavaScript, TypeScript, Next.js, Supabase, Node.js, Three.js</dd>
+
+          <!-- Three-Screen Overlapping Smartphone Showcase -->
+          <div class="phones-stage" role="region" aria-label="Nexus.talks mobile interface showcase">
+            <div class="phones-trio">
+              <!-- LEFT: Smaller phone behind central screen -->
+              <div class="phone-unit phone-unit--left">
+                <div class="phone-device">
+                  <div class="phone-screen" data-phone-screen="left">
+                    <div class="phone-placeholder" aria-hidden="true">
+                      <div class="phone-placeholder-head">
+                        <span class="phone-placeholder-brand">NEXUS.TALKS</span>
+                        <span class="phone-placeholder-dot"></span>
+                      </div>
+                      <div class="phone-placeholder-skeleton">
+                        <span class="sk-row sk-row--wide"></span>
+                        <span class="sk-row sk-row--mid"></span>
+                        <span class="sk-row sk-row--short"></span>
+                      </div>
+                      <div class="phone-placeholder-foot">
+                        <span class="phone-placeholder-status">Loading Conversations</span>
+                        <button type="button" class="phone-retry-btn" hidden>Retry Preview</button>
+                      </div>
+                    </div>
+                    <picture>
+                      <source type="image/webp" srcset="assets/nexus/demo-refinement-mobile-480w.webp 480w, assets/nexus/demo-refinement-mobile.webp 780w" sizes="(max-width: 768px) 28vw, 228px" />
+                      <img src="assets/nexus/demo-refinement-mobile.png" alt="Nexus.talks mobile conversations view in dark Wine theme with 3D avatars and Nexus Moments" width="780" height="1688" loading="lazy" decoding="async" data-phone-img />
+                    </picture>
+                  </div>
+                </div>
+              </div>
+
+              <!-- CENTER: Largest and tallest foreground phone -->
+              <div class="phone-unit phone-unit--center">
+                <div class="phone-device">
+                  <div class="phone-island" aria-hidden="true"></div>
+                  <div class="phone-screen" data-phone-screen="center">
+                    <div class="phone-placeholder" aria-hidden="true">
+                      <div class="phone-placeholder-head">
+                        <span class="phone-placeholder-brand">NEXUS.TALKS</span>
+                        <span class="phone-placeholder-dot"></span>
+                      </div>
+                      <div class="phone-placeholder-skeleton">
+                        <span class="sk-row sk-row--wide"></span>
+                        <span class="sk-row sk-row--mid"></span>
+                        <span class="sk-row sk-row--short"></span>
+                      </div>
+                      <div class="phone-placeholder-foot">
+                        <span class="phone-placeholder-status">Loading Moments UI</span>
+                        <button type="button" class="phone-retry-btn" hidden>Retry Preview</button>
+                      </div>
+                    </div>
+                    <picture>
+                      <source type="image/webp" srcset="assets/nexus/screenshot-mobile-nexustalks-480w.webp 480w, assets/nexus/screenshot-mobile-nexustalks.webp 720w" sizes="(max-width: 768px) 34vw, 286px" />
+                      <img src="assets/nexus/screenshot-mobile-nexustalks.jpg" alt="Nexus.talks mobile conversations and Nexus Moments live interface" width="720" height="1640" loading="eager" decoding="async" data-phone-img />
+                    </picture>
+                  </div>
+                </div>
+              </div>
+
+              <!-- RIGHT: Smaller phone behind central screen -->
+              <div class="phone-unit phone-unit--right">
+                <div class="phone-device">
+                  <div class="phone-screen" data-phone-screen="right">
+                    <div class="phone-placeholder" aria-hidden="true">
+                      <div class="phone-placeholder-head">
+                        <span class="phone-placeholder-brand">NEXUS.TALKS</span>
+                        <span class="phone-placeholder-dot"></span>
+                      </div>
+                      <div class="phone-placeholder-skeleton">
+                        <span class="sk-row sk-row--wide"></span>
+                        <span class="sk-row sk-row--mid"></span>
+                        <span class="sk-row sk-row--short"></span>
+                      </div>
+                      <div class="phone-placeholder-foot">
+                        <span class="phone-placeholder-status">Loading Active Chat</span>
+                        <button type="button" class="phone-retry-btn" hidden>Retry Preview</button>
+                      </div>
+                    </div>
+                    <picture>
+                      <source type="image/webp" srcset="assets/nexus/demo-mobile-chat-480w.webp 480w, assets/nexus/demo-mobile-chat.webp 780w" sizes="(max-width: 768px) 28vw, 228px" />
+                      <img src="assets/nexus/demo-mobile-chat.png" alt="Nexus.talks mobile active chat conversation interface" width="780" height="1688" loading="lazy" decoding="async" data-phone-img />
+                    </picture>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
-          <div>
-            <dt>Creative</dt>
-            <dd>CapCut, After Effects, Photoshop, DaVinci Resolve</dd>
+
+          <div class="nexus-details-grid">
+            <div>
+              <p class="nexus-desc">
+                Designed to move away from noisy algorithmic feeds, Nexus.talks brings conversations, Nexus Moments (Echoes), and community discovery into a quiet, focused interface. Powered by Next.js 15, React 19, TypeScript, Supabase PostgreSQL with Row Level Security, real-time WebSockets, and Cloudflare Workers edge runtime.
+              </p>
+              <div class="nexus-stack">
+                <span class="tech-tag">Next.js 15</span>
+                <span class="tech-tag">React 19</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Supabase RLS</span>
+                <span class="tech-tag">WebSockets</span>
+                <span class="tech-tag">Cloudflare Workers</span>
+              </div>
+            </div>
+
+            <div class="nexus-facts">
+              <div class="fact-cell">
+                <span class="fact-k">EDGE RUNTIME</span>
+                <span class="fact-v">Cloudflare Workers · OpenNext</span>
+              </div>
+              <div class="fact-cell">
+                <span class="fact-k">DATABASE &amp; SYNC</span>
+                <span class="fact-v">PostgreSQL 15 · Realtime</span>
+              </div>
+              <div class="fact-cell">
+                <span class="fact-k">DESIGN LANGUAGE</span>
+                <span class="fact-v">Wine &amp; Porcelain UI</span>
+              </div>
+              <div class="fact-cell">
+                <span class="fact-k">STATUS</span>
+                <span class="fact-v">Staging Live · Active Build</span>
+              </div>
+            </div>
           </div>
-          <div>
-            <dt>Edits &amp; Photos</dt>
-            <dd><a href="https://drive.google.com/drive/folders/1y2an9H3m9zOmzY_3EnYc4MgRO-wEkarM?usp=sharing" target="_blank" rel="noopener noreferrer">Open Google Drive archive &nearr;</a></dd>
+
+          <div class="nexus-extra-views">
+            <button type="button" class="extra-views-toggle" id="nexusViewsToggle" aria-expanded="false" aria-controls="nexusViewsGrid">
+              VIEW DESKTOP &amp; ADDITIONAL SCREENS ↓
+            </button>
+            <div class="extra-views-grid" id="nexusViewsGrid">
+              <figure class="extra-view-card">
+                <picture>
+                  <source type="image/webp" srcset="assets/nexus/demo-desktop-active-chat.webp" />
+                  <img src="assets/nexus/demo-desktop-active-chat.png" alt="Nexus.talks desktop active chat workspace" width="1414" height="807" loading="lazy" fetchpriority="low" decoding="async" />
+                </picture>
+                <figcaption>Desktop Workspace</figcaption>
+              </figure>
+              <figure class="extra-view-card">
+                <picture>
+                  <source type="image/webp" srcset="assets/nexus/demo-avatar-showcase.webp" />
+                  <img src="assets/nexus/demo-avatar-showcase.png" alt="Nexus.talks 3D avatar customization interface" width="1414" height="807" loading="lazy" fetchpriority="low" decoding="async" />
+                </picture>
+                <figcaption>3D Avatar System</figcaption>
+              </figure>
+              <figure class="extra-view-card">
+                <picture>
+                  <source type="image/webp" srcset="assets/nexus/demo-refinement-dark-profile.webp" />
+                  <img src="assets/nexus/demo-refinement-dark-profile.png" alt="Nexus.talks dark profile and privacy settings" width="1414" height="807" loading="lazy" fetchpriority="low" decoding="async" />
+                </picture>
+                <figcaption>Settings &amp; Privacy</figcaption>
+              </figure>
+              <figure class="extra-view-card">
+                <picture>
+                  <source type="image/webp" srcset="assets/nexus/demo-refinement-dark-discovery.webp" />
+                  <img src="assets/nexus/demo-refinement-dark-discovery.png" alt="Nexus.talks dark discovery hub" width="1414" height="807" loading="lazy" fetchpriority="low" decoding="async" />
+                </picture>
+                <figcaption>Discovery Hub</figcaption>
+              </figure>
+            </div>
           </div>
-        </dl>
+        </article>
+
+        <!-- 3. NOVARA (INTERACTIVE 3D SIMULATOR GALLERY) -->
+        <article class="novara-card glass-panel" id="novara" data-reveal>
+          <div class="novara-head">
+            <div>
+              <div class="project-meta-row">
+                <span class="meta-pill">02 · 3D SIMULATION</span>
+                <span class="meta-pill">Local Demo Build · localhost:5173</span>
+              </div>
+              <h3 class="novara-title">NOVARA</h3>
+              <p class="novara-tagline">Beyond the Horizon. A World Alive.</p>
+            </div>
+
+            <div class="novara-actions">
+              <button type="button" class="btn-solid" id="btnNovaraGameplay" aria-haspopup="dialog" aria-controls="novaraVideoModal">
+                Watch Gameplay Preview ▶
+              </button>
+            </div>
+          </div>
+
+          <div class="novara-frame">
+            <div class="novara-viewport" id="novaraViewport" role="region" aria-label="NOVARA 3D Screenshot Gallery">
+              <div class="novara-overlay-bar">
+                <button type="button" class="novara-pill" id="novaraPlayPauseBtn">PAUSE AUTOPLAY</button>
+                <div class="novara-pill" aria-live="polite">
+                  <span id="novaraSlideCurr">01</span> / 10
+                </div>
+              </div>
+
+              <button type="button" class="novara-arrow prev" id="novaraPrevBtn" aria-label="Previous NOVARA screenshot">&lsaquo;</button>
+              <button type="button" class="novara-arrow next" id="novaraNextBtn" aria-label="Next NOVARA screenshot">&rsaquo;</button>
+
+              <img id="novaraMainImg" src="assets/novara/hero-novara-skyline.webp" alt="NOVARA procedural 3D metropolis skyline rendered in WebGL2 and Three.js" width="1920" height="1080" loading="lazy" fetchpriority="low" decoding="async" />
+
+              <div class="novara-progress-track">
+                <div class="novara-progress-bar" id="novaraProgressBar"></div>
+              </div>
+            </div>
+
+            <div class="novara-thumbs" id="novaraThumbTrack" role="group" aria-label="NOVARA Views">
+              <button type="button" class="novara-thumb-item is-active" aria-pressed="true">01 SKYLINE</button>
+              <button type="button" class="novara-thumb-item" aria-pressed="false">02 AIRPORT</button>
+              <button type="button" class="novara-thumb-item" aria-pressed="false">03 METRO</button>
+              <button type="button" class="novara-thumb-item" aria-pressed="false">04 RAILWAY</button>
+              <button type="button" class="novara-thumb-item" aria-pressed="false">05 STREETS</button>
+              <button type="button" class="novara-thumb-item" aria-pressed="false">06 CANYON</button>
+              <button type="button" class="novara-thumb-item" aria-pressed="false">07 AERIAL</button>
+              <button type="button" class="novara-thumb-item" aria-pressed="false">08 WATERFRONT</button>
+              <button type="button" class="novara-thumb-item" aria-pressed="false">09 NIGHT</button>
+              <button type="button" class="novara-thumb-item" aria-pressed="false">10 DIRECTOR</button>
+            </div>
+
+            <div class="novara-caption-bar">
+              <span class="novara-caption-title" id="novaraCaptionLabel">01 · DOWNTOWN SKYLINE</span>
+              <span class="novara-caption-sub" id="novaraCaptionSub">Crown Plaza Skyscraper Core · Golden Hour Sunlight (17:21) · ACES Tone Mapping</span>
+            </div>
+          </div>
+
+          <div class="novara-body-grid">
+            <div>
+              <p class="nexus-desc">
+                An experimental 100% procedural 3D city and aviation simulator built with Three.js (r186), TypeScript, and WebGL2. Synthesizes Valemont Metropolis, a 5.1 km elevated metro line, passenger rail, autonomous road traffic, and a 21-scene Cinematic Director suite with zero external 3D model downloads.
+              </p>
+              <div class="nexus-stack">
+                <span class="tech-tag">Three.js r186</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">WebGL2</span>
+                <span class="tech-tag">100% Procedural</span>
+                <span class="tech-tag">HDR ACES</span>
+              </div>
+            </div>
+            <div class="fact-cell">
+              <span class="fact-k">LOCAL DEMONSTRATION DISCLOSURE</span>
+              <span class="fact-v">Developed and run locally on desktop WebGL hardware (localhost:5173). Not hosted as a public browser build.</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03. AUDIOCARE (OPEN SOURCE WINDOWS UTILITY — RIGHT BELOW NOVARA) -->
+        <article class="hoppods-card glass-panel" id="audiocare" data-reveal>
+          <div class="nexus-top">
+            <div>
+              <div class="project-meta-row">
+                <span class="meta-pill">03 · OPEN SOURCE</span>
+                <span class="meta-pill is-live"><span class="live-dot" aria-hidden="true"></span> MIT License</span>
+                <span class="meta-pill">Windows Utility</span>
+              </div>
+              <h3 class="nexus-title">AudioCare</h3>
+              <p class="nexus-subtitle">
+                A zero-dependency Windows battery monitor, discharge-based health estimator, 8-test Web Audio studio, and taskbar tray notifier for all Bluetooth earbuds, AirPods, headphones &amp; headsets.
+              </p>
+            </div>
+
+            <div class="nexus-actions">
+              <a href="https://github.com/theaasiff/audiocare/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-solid">
+                Download for Windows &darr;
+              </a>
+              <a href="https://github.com/theaasiff/audiocare" target="_blank" rel="noopener noreferrer" class="btn-glass">
+                GitHub Repository &nearr;
+              </a>
+            </div>
+          </div>
+
+          <div class="hoppods-trio" role="region" aria-label="AudioCare screenshots">
+            <figure class="hoppods-shot">
+              <img src="assets/audiocare/01-overview-light.png" alt="AudioCare overview dashboard in light mode showing live battery gauge and quick checks" width="1440" height="900" loading="lazy" decoding="async" />
+              <figcaption>01 · Overview (Light)</figcaption>
+            </figure>
+            <figure class="hoppods-shot">
+              <img src="assets/audiocare/02-earbud-tests-dark.png" alt="AudioCare acoustic test studio in dark mode with frequency sweep oscilloscope and EQ presets" width="1440" height="900" loading="lazy" decoding="async" />
+              <figcaption>02 · Earbud Tests (Dark)</figcaption>
+            </figure>
+            <figure class="hoppods-shot">
+              <img src="assets/audiocare/03-battery-health-light.png" alt="AudioCare battery health analytics with discharge history chart and charge time planner" width="1440" height="900" loading="lazy" decoding="async" />
+              <figcaption>03 · Battery Health</figcaption>
+            </figure>
+          </div>
+
+          <div class="hoppods-meta-grid">
+            <div>
+              <p class="nexus-desc">
+                Built with Node.js (zero npm packages), native Windows PnP PowerShell telemetry, Server-Sent Events, and the Web Audio API. Includes L/R stereo isolation, 20 Hz–18 kHz sweep with Wave/FFT oscilloscope, pink noise channel matching, Bluetooth latency tap test, bass rattle pulses, phase alignment, volume balance, and 5-second mic playback.
+              </p>
+              <div class="nexus-stack">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Windows PnP</span>
+                <span class="tech-tag">PowerShell Tray</span>
+                <span class="tech-tag">Web Audio API</span>
+                <span class="tech-tag">Zero Dependencies</span>
+              </div>
+            </div>
+            <div class="nexus-facts">
+              <div class="fact-cell">
+                <span class="fact-k">PLATFORM</span>
+                <span class="fact-v">Windows 10 / 11 (Local)</span>
+              </div>
+              <div class="fact-cell">
+                <span class="fact-k">PRIVACY</span>
+                <span class="fact-v">100% Local · No Cloud</span>
+              </div>
+              <div class="fact-cell">
+                <span class="fact-k">COMPATIBILITY</span>
+                <span class="fact-v">All Brands (Auto-Detect)</span>
+              </div>
+              <div class="fact-cell">
+                <span class="fact-k">LICENSE</span>
+                <span class="fact-v">MIT · Open Source</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04–07: UNIFIED LIQUID GLASS PROJECT CARDS -->
+        <div class="projects-grid">
+
+          <!-- 04. CALCULATOR -->
+          <article class="project-card project-card--calculator glass-panel" id="calculator" data-reveal>
+            <div>
+              <div class="project-card-visual" aria-hidden="true">
+                <span class="project-card-num">04</span>
+                <span class="project-card-motif">+ &minus; &times; &divide; =</span>
+              </div>
+              <span class="project-card-cat">WEB / INTERACTIVE UI</span>
+              <h3 class="project-card-title">Calculator</h3>
+              <p class="project-card-desc">
+                NEXUS Calculator — built to explore tactile interactive UI with a full set of operations and a running history log, wrapped in a dark, focused interface using HTML, CSS, and JavaScript.
+              </p>
+            </div>
+            <a class="project-link" href="https://nexuscalculater.netlify.app/" target="_blank" rel="noopener noreferrer">
+              <span>Open NEXUS Calculator</span>
+              <span aria-hidden="true">&nearr;</span>
+            </a>
+          </article>
+
+          <!-- 05. DEADCORE -->
+          <article class="project-card project-card--deadcore glass-panel" id="deadcore" data-reveal>
+            <div>
+              <div class="project-card-visual" aria-hidden="true">
+                <span class="project-card-num">05</span>
+                <span class="project-card-motif">SIGNAL / STATIC</span>
+              </div>
+              <span class="project-card-cat">EXPERIMENTAL WEB EXPERIENCE</span>
+              <h3 class="project-card-title">Deadcore</h3>
+              <p class="project-card-desc">
+                A liminal, ARG-style scroll experience — signals, static, and fragments with no clear explanation. Built with no goal beyond atmosphere, testing how far unease alone can carry an interaction.
+              </p>
+            </div>
+            <a class="project-link" href="https://deadcore.netlify.app/" target="_blank" rel="noopener noreferrer">
+              <span>Enter DEADCORE</span>
+              <span aria-hidden="true">&nearr;</span>
+            </a>
+          </article>
+
+          <!-- 06. NEXUS SPEED -->
+          <article class="project-card project-card--speed glass-panel" id="nexus-speed" data-reveal>
+            <div>
+              <div class="project-card-visual" aria-hidden="true">
+                <span class="project-card-num">06</span>
+                <span class="project-card-motif">PING &middot; DOWN &middot; UP</span>
+              </div>
+              <span class="project-card-cat">WEB / INTERNET TOOL</span>
+              <h3 class="project-card-title">Nexus Speed</h3>
+              <p class="project-card-desc">
+                A real-time internet speed test interface that measures latency, download, and upload performance inside a clean instrument layout.
+              </p>
+            </div>
+            <a class="project-link" href="https://nexusspeedbyaasif.netlify.app" target="_blank" rel="noopener noreferrer">
+              <span>Launch NEXUS Speed</span>
+              <span aria-hidden="true">&nearr;</span>
+            </a>
+          </article>
+
+          <!-- 07. DARK FILE -->
+          <article class="project-card project-card--darkfile glass-panel" id="dark-file" data-reveal>
+            <div>
+              <div class="project-card-visual" aria-hidden="true">
+                <span class="project-card-num">07</span>
+                <span class="project-card-motif">Case Archive</span>
+              </div>
+              <span class="project-card-cat">WEB / TRUE-CRIME DOCUMENTARY</span>
+              <h3 class="project-card-title">Dark File</h3>
+              <p class="project-card-desc">
+                The Dark File — an immersive, scroll-driven documentary archive telling a real historical case in chapters, built while exploring how a website can carry a story instead of only displaying information.
+              </p>
+              <p class="project-note">Viewer discretion advised — mature true-crime subject matter.</p>
+            </div>
+            <a class="project-link" href="https://thedarkfile.netlify.app/" target="_blank" rel="noopener noreferrer">
+              <span>Read The Dark File</span>
+              <span aria-hidden="true">&nearr;</span>
+            </a>
+          </article>
+
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="section section--last" id="contact" aria-labelledby="contactHeading">
+  <!-- 3. CREATIVE INTERESTS -->
+  <section class="section-block" id="interests" aria-labelledby="interestsHeading">
     <div class="container">
-      <div class="contact-wrap" data-reveal>
-        <h2 class="section-title" id="contactHeading">Contact</h2>
-        <div class="index-list">
-          <a class="index-row contact-item" href="#contact" data-contact="YWFzaWZzaWRkaXF1ZTA5QGdtYWlsLmNvbQ==">
-            <span class="index-num">01</span>
-            <span class="index-name">Email</span>
-            <span class="index-desc contact-value">Click to reveal email &amp; send</span>
-            <span class="index-arrow" aria-hidden="true">&nearr;</span>
-          </a>
-          <a class="index-row" href="https://github.com/theaasiff" target="_blank" rel="noopener noreferrer">
-            <span class="index-num">02</span>
-            <span class="index-name">GitHub</span>
-            <span class="index-desc">github.com/theaasiff</span>
-            <span class="index-arrow" aria-hidden="true">&nearr;</span>
-          </a>
-          <a class="index-row" href="https://www.instagram.com/aasiff.in/" target="_blank" rel="noopener noreferrer">
-            <span class="index-num">03</span>
-            <span class="index-name">Instagram</span>
-            <span class="index-desc">@aasiff.in</span>
-            <span class="index-arrow" aria-hidden="true">&nearr;</span>
-          </a>
-          <a class="index-row" href="https://discord.com/users/1522979423329190110" target="_blank" rel="noopener noreferrer">
-            <span class="index-num">04</span>
-            <span class="index-name">Discord</span>
-            <span class="index-desc">Connect on Discord</span>
-            <span class="index-arrow" aria-hidden="true">&nearr;</span>
-          </a>
+      <div class="section-header" data-reveal>
+        <div>
+          <p class="eyebrow">03 / CREATIVE INTERESTS</p>
+          <h2 class="section-title" id="interestsHeading">Disciplines &amp; Curiosity</h2>
         </div>
+        <p class="section-lead">
+          Where code meets visual editing, atmosphere, photography, and storytelling.
+        </p>
+      </div>
+
+      <div class="interests-grid">
+        <article class="interest-card glass-panel" data-reveal>
+          <div>
+            <span class="interest-index">01 · WEB &amp; INTERFACES</span>
+            <h3 class="interest-title">Systems &amp; Experience</h3>
+            <p class="interest-desc">
+              Building websites and interactive tools with attention to pacing, restraint, and how software feels to inhabit — from full-stack platforms to quiet, single-purpose experiments.
+            </p>
+          </div>
+          <div class="interest-tags">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">Interactive UI</span>
+          </div>
+        </article>
+
+        <article class="interest-card glass-panel" data-reveal>
+          <div>
+            <span class="interest-index">02 · VIDEO &amp; PHOTO</span>
+            <h3 class="interest-title">Editing &amp; Sky Studies</h3>
+            <p class="interest-desc">
+              Editing gaming videos and photos regularly in CapCut while learning After Effects, Photoshop, and DaVinci Resolve — alongside photographing the sky and cinematic framing.
+            </p>
+          </div>
+          <div>
+            <div class="interest-tags interest-tags--spaced">
+              <span class="tech-tag">CapCut</span>
+              <span class="tech-tag">After Effects</span>
+              <span class="tech-tag">Photoshop</span>
+              <span class="tech-tag">DaVinci Resolve</span>
+            </div>
+            <a class="interest-link" href="https://drive.google.com/drive/folders/1y2an9H3m9zOmzY_3EnYc4MgRO-wEkarM?usp=sharing" target="_blank" rel="noopener noreferrer">
+              Open Creative Archive &nearr;
+            </a>
+          </div>
+        </article>
+
+        <article class="interest-card glass-panel" data-reveal>
+          <div>
+            <span class="interest-index">03 · EXPLORATION</span>
+            <h3 class="interest-title">AI &amp; Darker Fiction</h3>
+            <p class="interest-desc">
+              Exploring emerging AI workflows, internet culture, and writing stories that often lean toward the darker side — treating tension and mystery as structural tools.
+            </p>
+          </div>
+          <div class="interest-tags">
+            <span class="tech-tag">AI Exploration</span>
+            <span class="tech-tag">Creative Writing</span>
+            <span class="tech-tag">Atmospheric Fiction</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PERSONAL JOURNEY -->
+  <section class="section-block" id="journey" aria-labelledby="journeyHeading">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div>
+          <p class="eyebrow">04 / PERSONAL JOURNEY</p>
+          <h2 class="section-title" id="journeyHeading">Where Things Stand</h2>
+        </div>
+      </div>
+
+      <div class="journey-card" data-reveal>
+        <div class="journey-heading-side">
+          <span class="journey-status">NOW · CLASS 12 · 2026</span>
+          <h3>Learning intentionally, without pretending to have every answer.</h3>
+        </div>
+
+        <div class="journey-entries">
+          <div class="journey-entry">
+            <span class="journey-entry-label">CURRENTLY STUDYING</span>
+            <p>
+              Studying in Class 12 while dedicating spare hours to web development, interface craft, and understanding how real-time systems hold together under the surface.
+            </p>
+          </div>
+          <div class="journey-entry">
+            <span class="journey-entry-label">CRAFT IN MOTION</span>
+            <p>
+              Stepping up from familiar editing in CapCut into deeper motion, color, and compositing workflows with After Effects, Photoshop, and DaVinci Resolve.
+            </p>
+          </div>
+          <div class="journey-entry">
+            <span class="journey-entry-label">BUILDING BY CURIOSITY</span>
+            <p>
+              Shipping things that don't always start with a grand plan — seeing what survives, what breaks, and what teaches something worth keeping.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CONTACT -->
+  <section class="section-block" id="contact" aria-labelledby="contactHeading">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div>
+          <p class="eyebrow">05 / CONTACT</p>
+          <h2 class="section-title" id="contactHeading">Let's Connect</h2>
+        </div>
+        <p class="section-lead">
+          Reach out, follow along, or explore the code behind the work.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <a class="contact-item glass-panel" href="#contact" data-contact="YWFzaWZzaWRkaXF1ZTA5QGdtYWlsLmNvbQ==" data-reveal>
+          <div>
+            <span class="contact-label">Email</span>
+            <span class="contact-value">Send a direct message</span>
+          </div>
+          <span class="contact-arrow" aria-hidden="true">
+            <svg class="contact-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M7 17L17 7" />
+              <path d="M9 7h8v8" />
+            </svg>
+          </span>
+        </a>
+
+        <a class="contact-item glass-panel" href="https://github.com/theaasiff" target="_blank" rel="noopener noreferrer" data-reveal>
+          <div>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">@theaasiff</span>
+          </div>
+          <span class="contact-arrow" aria-hidden="true">
+            <svg class="contact-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M7 17L17 7" />
+              <path d="M9 7h8v8" />
+            </svg>
+          </span>
+        </a>
+
+        <a class="contact-item glass-panel" href="https://www.instagram.com/aasiff.in/" target="_blank" rel="noopener noreferrer" data-reveal>
+          <div>
+            <span class="contact-label">Instagram</span>
+            <span class="contact-value">@aasiff.in</span>
+          </div>
+          <span class="contact-arrow" aria-hidden="true">
+            <svg class="contact-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M7 17L17 7" />
+              <path d="M9 7h8v8" />
+            </svg>
+          </span>
+        </a>
+
+        <a class="contact-item glass-panel" href="https://discord.com/users/1522979423329190110" target="_blank" rel="noopener noreferrer" data-reveal>
+          <div>
+            <span class="contact-label">Discord</span>
+            <span class="contact-value">Connect on Discord</span>
+          </div>
+          <span class="contact-arrow" aria-hidden="true">
+            <svg class="contact-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M7 17L17 7" />
+              <path d="M9 7h8v8" />
+            </svg>
+          </span>
+        </a>
       </div>
     </div>
   </section>
 
 </main>
 
-<!-- FOOTER -->
+<!-- ======================== FOOTER ======================== -->
 <footer class="site-footer">
   <div class="container footer-inner">
-    <span>&copy; 2026 Aasif &middot; @the.aasif9</span>
+    <span>&copy; 2026 Aasif &middot; Designed &amp; built by @the.aasif9</span>
     <div class="footer-links">
       <a href="#privacy">Privacy</a>
       <a href="#terms">Terms</a>
@@ -541,51 +888,82 @@
   </div>
 </footer>
 
-<!-- NOVARA MODAL -->
+<!-- ======================== NOVARA GAMEPLAY MODAL ======================== -->
 <div class="novara-modal" id="novaraVideoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="novaraVideoModalTitle">
   <div class="novara-modal-backdrop" id="novaraModalBackdrop"></div>
   <div class="novara-modal-card">
     <div class="novara-modal-head">
       <div>
-        <h3 id="novaraVideoModalTitle" class="novara-modal-title">NOVARA — Local Build Note</h3>
+        <span class="eyebrow novara-modal-eyebrow">CINEMATIC SHOWCASE</span>
+        <h3 id="novaraVideoModalTitle" class="novara-modal-title">NOVARA — Beyond the Horizon</h3>
       </div>
-      <button type="button" class="novara-modal-close" id="btnNovaraCloseModal" aria-label="Close modal">&times;</button>
+      <button type="button" class="novara-modal-close" id="btnNovaraCloseModal" aria-label="Close gameplay preview">&times;</button>
     </div>
     <div class="novara-modal-stage">
       <img class="novara-modal-poster" src="assets/novara/hero-novara-skyline.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" />
-      <p class="novara-modal-text">
-        NOVARA runs locally on desktop WebGL2 hardware (localhost:5173). There isn't a public video embed yet, so all 10 screenshots captured directly from the engine can be browsed in the gallery above.
-      </p>
+      <div class="novara-modal-copy">
+        <h4>Gameplay Video Slot Prepared</h4>
+        <p>
+          Recorded using NOVARA's in-engine Cinematic Director suite on the local WebGL2 build (localhost:5173). No public video stream is embedded yet; all 10 live engine captures can be explored directly in the gallery above.
+        </p>
+      </div>
     </div>
     <div class="novara-modal-foot">
       <span>Three.js r186 · TypeScript · WebGL2</span>
-      <button type="button" class="btn-outline" id="btnNovaraModalDone">Close</button>
+      <button type="button" class="btn-glass btn-glass--sm btn-glass--dark" id="btnNovaraModalDone">Close</button>
     </div>
   </div>
 </div>
 
-<!-- LEGAL VIEWS -->
+<!-- ======================== LEGAL VIEWS (#privacy / #terms) ======================== -->
 <div class="legal-page" id="privacy" role="region" aria-labelledby="privacyTitle">
-  <div class="container legal-inner">
-    <div class="legal-head">
-      <a href="#" class="nav-brand">Aasif</a>
-      <a href="#" class="btn-outline">&larr; Back</a>
+  <div class="legal-header">
+    <div class="legal-header-inner">
+      <a href="#" class="nav-brand">AASIF</a>
+      <a href="#" class="btn-glass btn-glass--sm">&larr; Back to Portfolio</a>
     </div>
+  </div>
+  <div class="legal-content">
     <h2 class="legal-title" id="privacyTitle">Privacy Policy</h2>
     <p class="legal-meta">Last updated: 2026</p>
-    <p>Static personal portfolio by Aasif (Class 12 student). No accounts, cookies, tracking scripts, or databases. Google Fonts serves web fonts using standard HTTP headers; external links follow their own privacy policies.</p>
+
+    <section class="legal-section">
+      <h3>1. Introduction</h3>
+      <p>This website is a personal portfolio created and maintained by Aasif, a Class 12 student. This Privacy Policy describes how technical information is handled when you visit this static portfolio.</p>
+    </section>
+
+    <section class="legal-section">
+      <h3>2. Data Collection &amp; Cookies</h3>
+      <p>This website does not use tracking cookies, user accounts, analytics trackers, or persistent databases. No personal information is collected or sold.</p>
+    </section>
+
+    <section class="legal-section">
+      <h3>3. Third-Party Services &amp; External Links</h3>
+      <p>Typography is served via Google Fonts, which processes standard HTTP request headers (such as IP address and browser user-agent) according to Google's Privacy Policy. External project and social links (Netlify, Cloudflare Workers, GitHub, Instagram, Discord, Google Drive) are governed by their respective privacy policies.</p>
+    </section>
   </div>
 </div>
 
 <div class="legal-page" id="terms" role="region" aria-labelledby="termsTitle">
-  <div class="container legal-inner">
-    <div class="legal-head">
-      <a href="#" class="nav-brand">Aasif</a>
-      <a href="#" class="btn-outline">&larr; Back</a>
+  <div class="legal-header">
+    <div class="legal-header-inner">
+      <a href="#" class="nav-brand">AASIF</a>
+      <a href="#" class="btn-glass btn-glass--sm">&larr; Back to Portfolio</a>
     </div>
+  </div>
+  <div class="legal-content">
     <h2 class="legal-title" id="termsTitle">Terms &amp; Conditions</h2>
     <p class="legal-meta">Last updated: 2026</p>
-    <p>Original copy, layout, and screenshots belong to Aasif unless noted otherwise. Linked demos and tools are provided as-is for viewing and testing.</p>
+
+    <section class="legal-section">
+      <h3>1. Introduction</h3>
+      <p>This website is a personal portfolio created and maintained by Aasif, a Class 12 student, showcasing software builds, visual experiments, and creative work.</p>
+    </section>
+
+    <section class="legal-section">
+      <h3>2. Intellectual Property &amp; Demonstrations</h3>
+      <p>Original copy, design, and project media remain the work of Aasif unless otherwise stated. Linked live demos and experiments are provided on an “as is” basis for informational and portfolio viewing purposes.</p>
+    </section>
   </div>
 </div>
 
