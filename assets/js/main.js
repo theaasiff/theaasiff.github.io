@@ -85,6 +85,12 @@
       const focusables = [navToggle, ...mobileDrawer.querySelectorAll("a, button")];
       trapTabCycle(e, focusables);
     });
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 768 && mobileDrawer.classList.contains("is-open")) {
+        setDrawerOpen(false, false);
+      }
+    });
   }
 
   if (siteNav) {
@@ -504,6 +510,7 @@
     let isInView = false;
     let slideTimer = null;
     let progressTimer = null;
+    let slideSwapTimer = null;
     let startTs = Date.now();
     const preloadedSlides = new Set([NOVARA_SLIDES[0].src]);
 
@@ -552,8 +559,13 @@
     function goToSlide(nextIdx, manual) {
       idx = (nextIdx + NOVARA_SLIDES.length) % NOVARA_SLIDES.length;
       const slide = NOVARA_SLIDES[idx];
+      if (slideSwapTimer) {
+        clearTimeout(slideSwapTimer);
+        slideSwapTimer = null;
+      }
       if (!reduceMotion) mainImg.classList.add("is-switching");
-      setTimeout(() => {
+      slideSwapTimer = setTimeout(() => {
+        slideSwapTimer = null;
         mainImg.src = slide.src;
         mainImg.alt = "NOVARA 3D City Simulator — " + slide.title;
         mainImg.classList.remove("is-switching");
@@ -637,6 +649,9 @@
 
     document.addEventListener("keydown", (e) => {
       if (!novaraSection) return;
+      if (document.body.classList.contains("is-legal-view")) return;
+      if (novaraModal && novaraModal.classList.contains("is-open")) return;
+      if (mobileDrawer && mobileDrawer.classList.contains("is-open")) return;
       if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) return;
       const rect = novaraSection.getBoundingClientRect();
       if (rect.top < window.innerHeight && rect.bottom > 0) {
@@ -697,8 +712,11 @@
     const link = e.target.closest("a[data-contact]");
     if (!link) return;
     e.preventDefault();
+    const encoded = link.getAttribute("data-contact");
+    if (!encoded) return;
     try {
-      const email = atob(link.getAttribute("data-contact"));
+      const email = atob(encoded).trim();
+      if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(email)) return;
       const valEl = link.querySelector(".contact-value");
       if (valEl) valEl.textContent = email;
       window.location.href = "mailto:" + email;
@@ -714,6 +732,15 @@
     const isPrivacy = hash === "privacy";
     const isTerms = hash === "terms";
     const isLegal = isPrivacy || isTerms;
+
+    if (isLegal) {
+      if (mobileDrawer && mobileDrawer.classList.contains("is-open")) {
+        setDrawerOpen(false, false);
+      }
+      if (novaraModal && novaraModal.classList.contains("is-open")) {
+        toggleNovaraModal(false);
+      }
+    }
 
     document.body.classList.toggle("is-legal-view", isLegal);
     if (privacyEl) privacyEl.classList.toggle("is-active", isPrivacy);

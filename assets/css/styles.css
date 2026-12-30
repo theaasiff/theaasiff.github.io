@@ -2512,6 +2512,7 @@ body.is-legal-view .site-footer {
    HOPPODS CARE SHOWCASE (07 · OPEN SOURCE WINDOWS UTILITY)
    ========================================================================== */
 .hoppods-card {
+  border-radius: 26px;
   padding: clamp(1.4rem, 3vw, 2.3rem);
 }
 
@@ -2569,4 +2570,89 @@ body.is-legal-view .site-footer {
   .hoppods-meta-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* ==========================================================================
+   PROJECT DETAIL SUBPAGES & 404 PAGE (NO INLINE STYLES FOR STRICT CSP)
+   ========================================================================== */
+.project-page {
+  padding-block: 3rem 5rem;
+  max-width: 980px;
+}
+
+.project-page-back {
+  margin-bottom: 2rem;
+  display: inline-flex;
+}
+
+.project-page-card {
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.project-page-eyebrow {
+  margin-bottom: 0.5rem;
+}
+
+.project-page-title {
+  margin-bottom: 0.75rem;
+}
+
+.project-page-title--tight {
+  margin-bottom: 0.5rem;
+}
+
+.project-page-subtitle {
+  margin-bottom: 1.5rem;
+}
+
+.project-page-actions {
+  margin-bottom: 2rem;
+}
+
+.project-page-media {
+  border-radius: 14px;
+  border: 1px solid rgba(18, 28, 22, 0.08);
+}
+
+.project-page-desc {
+  margin-top: 1.5rem;
+}
+
+.project-page-cta {
+  margin-top: 1.5rem;
+  display: inline-flex;
+}
+
+.not-found-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-block: 3rem;
+}
+
+.not-found-card {
+  max-width: 560px;
+  width: 100%;
+  border-radius: 26px;
+  padding: clamp(2rem, 5vw, 3rem);
+  text-align: center;
+}
+
+.not-found-code {
+  font-family: var(--f-mono);
+  font-size: clamp(2.8rem, 7vw, 4.25rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--wine);
+  line-height: 1;
+  margin-bottom: 0.75rem;
+}
+
+.not-found-actions {
+  margin-top: 1.75rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
 }

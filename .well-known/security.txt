@@ -1,0 +1,4 @@
+Contact: https://github.com/theaasiff
+Expires: 2027-12-30T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://theaasiff.github.io/.well-known/security.txt
