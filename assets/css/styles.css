@@ -4,30 +4,30 @@
    ========================================================================== */
 
 :root {
-  /* Neutral Porcelain & Architectural Stone Palette */
-  --bg:               #F5F0EA;
-  --bg-elevated:      #FAF7F3;
-  --bg-deep:          #141211;
-  --ink:              #141210;
-  --ink-secondary:    #4A4340;
-  --ink-muted:        #6E6560;
-  --ink-inverse:      #F5F0EA;
+  /* Rich Eucalyptus & Forest Sage Palette */
+  --bg:               #E3EAE3;
+  --bg-elevated:      #F2F5F1;
+  --bg-deep:          #111A14;
+  --ink:              #121C16;
+  --ink-secondary:    #3B4D42;
+  --ink-muted:        #5A6D61;
+  --ink-inverse:      #F5F8F5;
 
-  /* Reserved Project Identity Accents (subtle, non-neon) */
-  --wine:             #542C38;
-  --wine-soft:        rgba(84, 44, 56, 0.10);
-  --amber-muted:      #8C6A3F;
-  --olive-status:     #2F6F4E;
+  /* Reserved Forest Accents */
+  --wine:             #1E4A36;
+  --wine-soft:        rgba(30, 74, 54, 0.12);
+  --amber-muted:      #6A7B5E;
+  --olive-status:     #1E6B47;
 
   /* Liquid Glass Tokens */
-  --glass-bg:         rgba(255, 255, 255, 0.56);
-  --glass-bg-strong:  rgba(255, 255, 255, 0.72);
-  --glass-bg-dark:    rgba(24, 21, 20, 0.80);
-  --glass-border:     rgba(255, 255, 255, 0.78);
-  --glass-border-sub: rgba(20, 18, 16, 0.09);
-  --glass-highlight:  inset 0 1px 0 rgba(255, 255, 255, 0.90), inset 0 -1px 0 rgba(20, 18, 16, 0.04);
-  --glass-shadow:     0 14px 38px -14px rgba(20, 18, 16, 0.12), 0 2px 8px -2px rgba(20, 18, 16, 0.05);
-  --glass-shadow-lg:  0 28px 64px -20px rgba(20, 18, 16, 0.20), 0 6px 18px -4px rgba(20, 18, 16, 0.08);
+  --glass-bg:         rgba(247, 249, 246, 0.72);
+  --glass-bg-strong:  rgba(249, 251, 248, 0.88);
+  --glass-bg-dark:    rgba(18, 28, 22, 0.84);
+  --glass-border:     rgba(255, 255, 255, 0.85);
+  --glass-border-sub: rgba(18, 28, 22, 0.11);
+  --glass-highlight:  inset 0 1px 0 rgba(255, 255, 255, 0.90), inset 0 -1px 0 rgba(18, 28, 22, 0.04);
+  --glass-shadow:     0 14px 38px -14px rgba(18, 28, 22, 0.12), 0 2px 8px -2px rgba(18, 28, 22, 0.05);
+  --glass-shadow-lg:  0 28px 64px -20px rgba(18, 28, 22, 0.18), 0 6px 18px -4px rgba(18, 28, 22, 0.08);
   --blur:             18px;
 
   /* Typography */
@@ -77,9 +77,9 @@ body {
   min-height: 100vh;
   background-color: var(--bg);
   background-image:
-    radial-gradient(1100px 620px at 14% -4%, rgba(255, 255, 255, 0.72), transparent 62%),
-    radial-gradient(900px 560px at 88% 12%, rgba(212, 200, 188, 0.40), transparent 60%),
-    radial-gradient(1000px 640px at 50% 95%, rgba(220, 210, 198, 0.35), transparent 65%);
+    radial-gradient(1050px 620px at 12% -6%, rgba(255, 255, 255, 0.72), transparent 60%),
+    radial-gradient(920px 580px at 90% 14%, rgba(136, 168, 144, 0.34), transparent 62%),
+    radial-gradient(900px 520px at 50% 98%, rgba(162, 188, 166, 0.28), transparent 65%);
   color: var(--ink);
   font-family: var(--f-sans);
   font-size: 16px;
@@ -90,7 +90,7 @@ body {
 }
 
 ::selection {
-  background: rgba(84, 44, 56, 0.16);
+  background: rgba(30, 74, 54, 0.16);
   color: var(--ink);
 }
 
@@ -239,7 +239,7 @@ section[id] {
   min-height: 3.35rem;
   padding: 0.45rem 0.75rem 0.45rem 1.25rem;
   border-radius: 999px;
-  background: rgba(250, 247, 243, 0.72);
+  background: rgba(247, 249, 246, 0.72);
   border: 1px solid rgba(255, 255, 255, 0.85);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.92),
@@ -255,7 +255,7 @@ section[id] {
 }
 
 .site-nav.is-scrolled .nav-shell {
-  background: rgba(250, 247, 243, 0.88);
+  background: rgba(247, 249, 246, 0.88);
   border-color: rgba(255, 255, 255, 0.94);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.96),
@@ -363,7 +363,7 @@ section[id] {
   min-width: 196px;
   padding: 0.85rem 1rem;
   border-radius: 14px;
-  background: rgba(250, 247, 243, 0.94);
+  background: rgba(247, 249, 246, 0.94);
   border: 1px solid rgba(20, 18, 16, 0.10);
   box-shadow: var(--glass-shadow-lg);
   backdrop-filter: blur(18px);
@@ -456,7 +456,7 @@ section[id] {
   flex-direction: column;
   justify-content: space-between;
   padding: 6.25rem var(--pad-x) 2.5rem;
-  background: rgba(245, 240, 234, 0.94);
+  background: rgba(227, 234, 227, 0.94);
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
   opacity: 0;
@@ -582,9 +582,9 @@ section[id] {
 }
 
 .btn-solid {
-  background: var(--ink);
-  color: var(--ink-inverse);
-  box-shadow: 0 10px 24px -10px rgba(20, 18, 16, 0.45);
+  background: #1E4A36;
+  color: #F5F8F5;
+  box-shadow: 0 10px 24px -10px rgba(30, 74, 54, 0.45);
 }
 
 .btn-solid:hover {
@@ -623,7 +623,7 @@ section[id] {
 .btn-glass--dark {
   background: rgba(255, 255, 255, 0.12);
   border-color: rgba(255, 255, 255, 0.22);
-  color: #F5F0EA;
+  color: #F5F8F5;
 }
 
 .btn-glass--dark:hover {
@@ -934,7 +934,7 @@ section[id] {
 
 .meta-pill.is-wine {
   background: var(--wine-soft);
-  border-color: rgba(84, 44, 56, 0.18);
+  border-color: rgba(30, 74, 54, 0.18);
   color: var(--wine);
 }
 
@@ -971,12 +971,12 @@ section[id] {
   padding: clamp(2rem, 4.5vw, 3.25rem) clamp(0.75rem, 2vw, 2rem);
   border-radius: 22px;
   background:
-    radial-gradient(520px 320px at var(--gx, 50%) var(--gy, 42%), rgba(255, 255, 255, 0.88), rgba(236, 228, 220, 0.45) 72%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.45) 0%, rgba(240, 232, 224, 0.35) 100%);
+    radial-gradient(520px 320px at var(--gx, 50%) var(--gy, 42%), rgba(255, 255, 255, 0.88), rgba(222, 232, 223, 0.45) 72%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.45) 0%, rgba(228, 236, 229, 0.35) 100%);
   border: 1px solid rgba(255, 255, 255, 0.82);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.95),
-    inset 0 -24px 48px -28px rgba(84, 44, 56, 0.08);
+    inset 0 -24px 48px -28px rgba(30, 74, 54, 0.08);
   margin-bottom: 2rem;
   transition: border-color 420ms var(--ease), box-shadow 420ms var(--ease);
 }
@@ -1107,7 +1107,7 @@ section[id] {
     inset 0 1px 1.5px rgba(255, 255, 255, 0.45),
     inset 0 -1px 2px rgba(0, 0, 0, 0.72),
     0 36px 68px -20px rgba(20, 18, 16, 0.48),
-    0 10px 24px -6px rgba(84, 44, 56, 0.16);
+    0 10px 24px -6px rgba(30, 74, 54, 0.16);
 }
 
 .phone-unit--left .phone-device,
@@ -1602,7 +1602,7 @@ section[id] {
   border: 1px solid rgba(255, 255, 255, 0.18);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  color: #F5F0EA;
+  color: #F5F8F5;
   font-family: var(--f-mono);
   font-size: 0.66rem;
   letter-spacing: 0.08em;
@@ -1623,7 +1623,7 @@ section[id] {
   border: 1px solid rgba(255, 255, 255, 0.22);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  color: #F5F0EA;
+  color: #F5F8F5;
   transition: background 240ms var(--ease), transform 280ms var(--ease-spring), border-color 240ms var(--ease);
 }
 
@@ -1655,7 +1655,7 @@ section[id] {
   height: 100%;
   transform-origin: left center;
   transform: scaleX(0);
-  background: rgba(245, 240, 234, 0.88);
+  background: rgba(227, 234, 227, 0.88);
 }
 
 .novara-thumbs {
@@ -1682,7 +1682,7 @@ section[id] {
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.10);
   background: rgba(255, 255, 255, 0.04);
-  color: rgba(245, 240, 234, 0.72);
+  color: rgba(227, 234, 227, 0.72);
   font-family: var(--f-mono);
   font-size: 0.64rem;
   letter-spacing: 0.06em;
@@ -1699,9 +1699,9 @@ section[id] {
 
 .novara-thumb-item.is-active,
 .novara-thumb-item:hover {
-  background: rgba(245, 240, 234, 0.14);
-  border-color: rgba(245, 240, 234, 0.34);
-  color: #F5F0EA;
+  background: rgba(227, 234, 227, 0.14);
+  border-color: rgba(227, 234, 227, 0.34);
+  color: #F5F8F5;
 }
 
 .novara-caption-bar {
@@ -1713,7 +1713,7 @@ section[id] {
   padding: 0.75rem 1rem;
   background: #12100F;
   border-top: 1px solid rgba(255, 255, 255, 0.07);
-  color: #F5F0EA;
+  color: #F5F8F5;
 }
 
 .novara-caption-title {
@@ -1725,7 +1725,7 @@ section[id] {
 
 .novara-caption-sub {
   font-size: 0.82rem;
-  color: rgba(245, 240, 234, 0.72);
+  color: rgba(227, 234, 227, 0.72);
 }
 
 .novara-body-grid {
@@ -1817,15 +1817,15 @@ section[id] {
 
 .project-card--deadcore .project-card-desc,
 .project-card--deadcore .project-card-cat {
-  color: rgba(245, 240, 234, 0.72);
+  color: rgba(227, 234, 227, 0.72);
 }
 
 .project-card--deadcore .project-card-visual {
   background:
-    repeating-linear-gradient(0deg, rgba(245, 240, 234, 0.04) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(0deg, rgba(227, 234, 227, 0.04) 0 1px, transparent 1px 4px),
     rgba(10, 9, 9, 0.85);
   border-color: rgba(255, 255, 255, 0.10);
-  color: rgba(245, 240, 234, 0.78);
+  color: rgba(227, 234, 227, 0.78);
 }
 
 .project-card--deadcore .project-link {
@@ -2170,7 +2170,7 @@ section[id] {
 
 .contact-item:hover .contact-arrow {
   background: var(--wine-soft);
-  border-color: rgba(84, 44, 56, 0.22);
+  border-color: rgba(30, 74, 54, 0.22);
   color: var(--wine);
 }
 
@@ -2244,7 +2244,7 @@ section[id] {
   border-radius: 22px;
   overflow: hidden;
   background: #171514;
-  color: #F5F0EA;
+  color: #F5F8F5;
   border: 1px solid rgba(255, 255, 255, 0.16);
   box-shadow: 0 32px 64px -20px rgba(0, 0, 0, 0.65);
   opacity: 0.4;
@@ -2272,7 +2272,7 @@ section[id] {
 .novara-modal-eyebrow {
   display: block;
   margin-bottom: 0.2rem;
-  color: rgba(245, 240, 234, 0.65);
+  color: rgba(227, 234, 227, 0.65);
 }
 
 .novara-modal-title {
@@ -2284,7 +2284,7 @@ section[id] {
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   font-family: var(--f-mono);
   font-size: 0.7rem;
-  color: rgba(245, 240, 234, 0.68);
+  color: rgba(227, 234, 227, 0.68);
 }
 
 .novara-modal-close {
@@ -2292,7 +2292,7 @@ section[id] {
   height: 2rem;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.1);
-  color: #F5F0EA;
+  color: #F5F8F5;
   font-size: 1.2rem;
   line-height: 1;
   transition: background 200ms var(--ease), transform 240ms var(--ease-spring);
@@ -2336,7 +2336,7 @@ section[id] {
 
 .novara-modal-copy p {
   font-size: 0.92rem;
-  color: rgba(245, 240, 234, 0.8);
+  color: rgba(227, 234, 227, 0.8);
 }
 
 body.is-legal-view .site-nav,
@@ -2372,7 +2372,7 @@ body.is-legal-view .site-footer {
   top: 0;
   z-index: 40;
   padding: 1rem var(--pad-x);
-  background: rgba(245, 240, 234, 0.85);
+  background: rgba(227, 234, 227, 0.85);
   border-bottom: 1px solid rgba(20, 18, 16, 0.08);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
