@@ -1364,8 +1364,8 @@ section[id] {
 /* Nexus.talks Architecture Details + Desktop Preview Toggle */
 .nexus-details-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: 1.5rem 2.5rem;
+  grid-template-columns: 1fr;
+  gap: 1rem;
   align-items: start;
 }
 
@@ -1730,8 +1730,8 @@ section[id] {
 
 .novara-body-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
-  gap: 1.5rem 2.25rem;
+  grid-template-columns: 1fr;
+  gap: 1rem;
   align-items: start;
 }
 
@@ -2557,8 +2557,8 @@ body.is-legal-view .site-footer {
 
 .hoppods-meta-grid {
   display: grid;
-  grid-template-columns: 1.45fr 1fr;
-  gap: 1.5rem;
+  grid-template-columns: 1fr;
+  gap: 1rem;
   margin-top: 1.5rem;
   align-items: start;
 }
